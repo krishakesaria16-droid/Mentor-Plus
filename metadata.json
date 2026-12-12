@@ -1,0 +1,6 @@
+{
+  "name": "MENTOR+ Tuition Classes",
+  "description": "Premium English-medium tuition classes and home tutoring in Rajkot for Classes 1 to 10 across State Board (GSEB), ICSE, and CBSE, led by Amee Kesariya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
